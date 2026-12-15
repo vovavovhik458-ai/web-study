@@ -8,6 +8,8 @@
 | №2 | HTML5, CSS3, JavaScript, Ajax | `lab2` |
 | №3 | React | `lab3` |
 | №4 | Vue | `lab4` |
+| №5 | Single-SPA: оркестратор с React и Vue | `lab5` |
+| №6 | SSO через Google | `lab6` |
 
-Каждая лабораторная лежит в своей ветке (`lab1`, `lab2`, `lab3`, `lab4`)
+Каждая лабораторная лежит в своей ветке (`lab1`–`lab6`)
 в папке с таким же названием.
