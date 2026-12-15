@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+    line-height: 1.5;
+}
+
+.page {
+    max-width: 680px;
+    margin: 60px auto;
+    padding: 0 16px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    color: #2c5f9e;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 6px 0 8px;
+}
+
+.lead {
+    color: #555;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 6px 18px rgba(20, 40, 70, 0.08);
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.muted {
+    color: #666;
+    font-size: 14px;
+}
+
+.login p.muted {
+    margin-bottom: 14px;
+}
+
+.message {
+    margin-top: 14px;
+    color: #b45309;
+    font-size: 14px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.profile img {
+    border-radius: 50%;
+}
+
+.profile p {
+    margin-bottom: 4px;
+}
+
+.profile button,
+.login button {
+    margin-top: 12px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #2c5f9e;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.profile button:hover {
+    background: #244d82;
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
