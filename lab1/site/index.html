@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Мой первый сайт на nginx</h1>
+        <p>Лабораторная работа №1</p>
+    </header>
+
+    <main>
+        <p>
+            Эта страница лежит на моём компьютере в папке <code>site</code>
+            и подключена в контейнер Docker. Её отдаёт веб-сервер nginx
+            по адресу <code>http://localhost:5143</code>.
+        </p>
+
+        <h2>Как запустить</h2>
+        <pre>docker compose up -d</pre>
+
+        <h2>Что я сделал</h2>
+        <ul>
+            <li>создал контейнер с nginx;</li>
+            <li>написал свой конфиг nginx;</li>
+            <li>подключил папку с сайтом с компьютера в контейнер;</li>
+            <li>сделал эту страницу.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>2026, лабораторная работа №1</p>
+    </footer>
+</body>
+</html>
